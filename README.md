@@ -1,2 +1,3 @@
 # portfolio
-my portfolio with all my info
+
+this is my potofolio that contains all my work info

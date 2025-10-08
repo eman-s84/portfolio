@@ -1,0 +1,230 @@
+:root {
+  --main-color: #ebe8e8;
+  --sec-color: 255, 165, 0;
+  --page-font: "Arial", sans-serif;
+}
+
+body {
+  font-family: var(--page-font);
+  font-weight: 400;
+  font-style: normal;
+}
+.land {
+  background: linear-gradient(
+    to right,
+    white,
+    rgb(var(--sec-color), 0.2),
+    var(--main-color)
+  );
+  height: 130vh;
+}
+
+/* /////////////////////responsive */
+
+@media screen and (max-width: 750px) {
+  .land {
+    background: linear-gradient(
+      to bottom,
+      white,
+      rgb(var(--sec-color), 0.2),
+      var(--main-color)
+    );
+    height: 100vh;
+  }
+  .intro {
+    flex-direction: column-reverse !important;
+    text-align: center;
+    justify-content: center !important;
+    align-items: center !important;
+    top: 100px !important;
+  }
+  .nn {
+    width: 100% !important;
+  }
+  .mpic {
+    width: 50% !important;
+    height: auto !important;
+  }
+  .sh {
+    font-size: 30px !important;
+  }
+  .line1 {
+    top: -15px !important;
+  }
+
+  .up {
+    bottom: 20px !important;
+    right: 20px !important;
+  }
+  .abcon {
+    top: 20px !important;
+  }
+  .aboutimg {
+    width: 50% !important;
+    height: auto !important;
+    align-items: center !important;
+  }
+  .abh {
+    position: absolute;
+    top: 20px;
+    left: 130px;
+  }
+  .abdata {
+    padding: 20px !important;
+  }
+  #skills {
+    margin-top: 20px !important;
+    padding-top: 30px;
+
+    position: relative;
+    top: 5px;
+  }
+  #shp {
+    display: none;
+  }
+}
+
+/*********************************/
+
+.nn {
+  width: 50%;
+}
+.nb:hover {
+  font-size: xx-large;
+  color: rgb(var(--sec-color));
+  transform: translateX(50px);
+  transition: transform 0.3s ease;
+}
+.imglogo {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+.act {
+  background-color: rgb(var(--sec-color)) !important;
+  font-weight: bold;
+  color: white !important;
+  border-radius: 10px;
+}
+.hov {
+  font-weight: bold;
+}
+.hov:hover {
+  background-color: rgb(227 223 223) !important;
+  font-weight: bold;
+  color: rgb(var(--sec-color)) !important;
+  border-radius: 10px;
+}
+.intro {
+  top: 150px;
+  position: relative;
+}
+.sh {
+  color: rgb(var(--sec-color));
+  font-size: 80px;
+  font-weight: bold;
+}
+
+.hbtn {
+  background-color: white;
+  color: rgb(var(--sec-color));
+  font-weight: bold;
+  border-radius: 10px;
+  border-color: rgb(var(--sec-color));
+  padding: 15px;
+}
+.hbtn:hover {
+  background-color: rgb(var(--sec-color));
+  color: white !important;
+
+  transform: scale(1.1);
+  transition: all 0.5s ease-in-out;
+}
+
+/* start tool box */
+.tbx {
+  position: fixed;
+  top: 20%;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  z-index: 1000;
+  height: 500px;
+  width: 300px;
+  background-color: white;
+  border: 2px solid rgb(var(--sec-color));
+  border-radius: 10px;
+  left: -300px;
+  transition: left 1s ease;
+}
+.tbx .line1 {
+  position: absolute;
+  font-size: 24px;
+  text-align: center;
+  background-color: rgb(var(--sec-color));
+  color: white;
+  left: 300px;
+  top: 50%;
+}
+.clrbx {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0.2;
+}
+.activecb {
+  width: 40px;
+  height: 40px;
+  opacity: 1;
+  border: 3px solid grey;
+  transition: all 0.5s ease;
+}
+/******* end tool box ********/
+
+/* up buuton*/
+
+.up {
+  position: fixed;
+  bottom: 100px;
+  right: 100px;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(var(--sec-color));
+  border-radius: 50%;
+  text-align: center;
+  color: white;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  display: none;
+  box-shadow: black 0px 0px 10px;
+  transition: all 1s ease;
+}
+
+/*about container*/
+.abcon {
+  top: -400px;
+  padding-bottom: 20px;
+  border: 1px solid lightgray;
+  padding-top: 20px;
+  background: white;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+.abh {
+  color: rgb(var(--sec-color));
+  font-weight: bold;
+  text-align: center;
+}
+#about {
+  background-color: var(--main-color);
+}
+#skills {
+  background-color: var(--main-color);
+  position: relative;
+
+  top: -337px;
+}

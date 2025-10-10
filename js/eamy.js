@@ -76,3 +76,33 @@ let observer = new IntersectionObserver(
 );
 
 observer.observe(target);
+
+// end progress bar animation
+
+let targetw = document.getElementById("whatido");
+
+let observerw = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        document.querySelectorAll(".wic").forEach((el, index) => {
+          setTimeout(() => {
+            el.style.animation = "slideIn 0.8s ease-out forwards";
+          }, index * 500);
+        });
+      } else {
+        document.querySelectorAll(".wic").forEach((el, index) => {
+          el.style.transform.translatex = "-100%";
+          el.style.opacity = "0";
+          el.style.animation = "none";
+        });
+        ////////////////////
+      }
+    });
+  },
+  {
+    threshold: 0.5, // Trigger when 50% of the div is visible
+  }
+);
+
+observerw.observe(targetw);

@@ -82,6 +82,22 @@ body {
   #shp {
     display: none;
   }
+  .wcon {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .hp {
+    display: none;
+  }
+  .wddiv {
+    width: 100% !important;
+    text-align: center !important;
+  }
+  .wdcrd {
+    width: 100% !important;
+    text-align: center !important;
+  }
 }
 
 /*********************************/
@@ -100,7 +116,7 @@ body {
   width: 40px;
   border-radius: 50%;
 }
-.act {
+.active {
   background-color: rgb(var(--sec-color)) !important;
   font-weight: bold;
   color: white !important;
@@ -227,4 +243,44 @@ body {
   position: relative;
 
   top: -337px;
+}
+#whatido {
+  background-color: var(--main-color);
+  position: relative;
+  top: -270px;
+}
+#portfolio {
+  position: relative;
+  top: -250px;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translatex(200px);
+    opacity: 0;
+  }
+  to {
+    transform: translatex(0);
+    opacity: 1;
+  }
+}
+.wit {
+  color: rgb(var(--sec-color));
+  font-weight: bold;
+}
+.wic {
+  width: 75%;
+  margin: 20px;
+}
+
+.wic:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+  border-left: 20px solid rgb(var(--sec-color));
+  transition: all 0.3s ease;
+}
+.wdocrdimg {
+  width: 25%;
+
+  border-radius: 10px;
 }

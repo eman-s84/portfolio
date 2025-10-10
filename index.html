@@ -25,8 +25,8 @@
  
   </head>
   <body>
-    <div class="land  "">
-    <nav class="navbar navbar-expand-xl bg-body-tertiary fixed-top">
+    
+    <nav id="navbar-example2" class="navbar navbar-expand-xl bg-body-tertiary fixed-top">
       <div class="container py-3">
         <a class="navbar-brand nb" href="#">
             <img class="imglogo" src="asset/es-logo.png" alt="logo" />
@@ -45,7 +45,7 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link active act hov " aria-current="page" href="#home"
+              <a class="nav-link active active hov " aria-current="page" href="#home"
                 >Home</a
               >
             </li>
@@ -58,6 +58,9 @@
             <li class="nav-item ">
               <a class="nav-link hov" href="#portfolio">Portfolio</a>
             </li>
+              <li class="nav-item ">
+              <a class="nav-link hov" href="#whatido">What I do</a>
+            </li>
             <li class="nav-item ">
               <a class="nav-link hov" href="#contact">Contact</a>
             </li>
@@ -65,15 +68,9 @@
     </div>
       </div>
     </nav>
-     <intro class="container d-flex justify-content-between intro" id="home">
-        <hi class="text-left   nn">
-            <h1 class=""><span class="sh"> Hello </span>I'm Eman Samy </h1>
-            <p class="fs-3 ">I"m a full stack web developer based in Cairo Egypt.I have 15+ years experiance,I built cretive websites from scratch </p>
-        <button type="button" class="btn hbtn"><a href="mailto:eamysamy@gmail.com" style="text-decoration: none; color: var(--sec-color);">Say hi!</a></button>   
-         </hi>
-        <pic class=""><img class="img  img-thumbnail rounded mpic  " src="asset/me.png"></pic>
-      </intro>
-     </div>
+
+ 
+
      <toolbox class="tbx">
         <div class="line1">
             <i class="bi bi-sliders" onclick="showtbx();"></i>
@@ -97,7 +94,21 @@
         </div>
 </fnts>
      </toolbox>
-
+<div data-bs-spy="scroll" data-bs-target="#navbar-example2" 
+data-bs-root-margin="0px 0px -40%" 
+data-bs-smooth-scroll="true"
+ class="scrollspy-example bg-body-tertiary p-3 rounded-2"
+  tabindex="0">
+      <div class="land  ">
+   <intro class="container d-flex justify-content-between intro" id="home">
+        <hi class="text-left   nn">
+            <h1 class=""><span class="sh"> Hello </span>I'm Eman Samy </h1>
+            <p class="fs-3 ">I"m a full stack web developer based in Cairo Egypt.I have 15+ years experiance,I built cretive websites from scratch </p>
+        <button type="button" class="btn hbtn"><a href="mailto:eamysamy@gmail.com" style="text-decoration: none; color: var(--sec-color);">Say hi!</a></button>   
+         </hi>
+        <pic class=""><img class="img  img-thumbnail rounded mpic  " src="asset/me.png"></pic>
+      </intro>
+</div>
      <section class="about  " id="about">
         <div class="container abcon">
             <div class="row d-flex align-items-center">
@@ -179,6 +190,109 @@ To stay ahead in the fast-evolving tech landscape, I’m actively expanding my s
             </div>  
         </div>
       </section>
+      <section class="portfolio container " id="portfolio">
+       
+            <h2 class="text-center mb-5 ">My Portfolio</h2>
+            <div class="row d-flex justify-content-center align-items-center text-center">
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card pfc">
+                        <img src="asset/portfolio1.png" class="card-img-top" alt="project1">
+                        <div class="card-body">
+                            <h5 class="card-title pft">Project Title 1</h5>
+                            <p class="card-text pfd">A brief description of Project 1, highlighting its features and technologies used.</p>
+                            <a href="#" class="btn hbtn">View Project</a>     
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card pfc">
+                        <img src="asset/portfolio1.png" class="card-img-top" alt="project1">
+                        <div class="card-body">
+                            <h5 class="card-title pft">Project Title 1</h5>
+                            <p class="card-text pfd">A brief description of Project 1, highlighting its features and technologies used.</p>
+                            <a href="#" class="btn hbtn">View Project</a>     
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card pfc">
+                        <img src="asset/portfolio1.png" class="card-img-top" alt="project1">
+                        <div class="card-body">
+                            <h5 class="card-title pft">Project Title 1</h5>
+                            <p class="card-text pfd">A brief description of Project 1, highlighting its features and technologies used.</p>
+                            <a href="#" class="btn hbtn">View Project</a>     
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                    <div class="card pfc">
+                        <img src="asset/portfolio1.png" class="card-img-top" alt="project1">
+                        <div class="card-body">
+                            <h5 class="card-title pft">Project Title 1</h5>
+                            <p class="card-text pfd">A brief description of Project 1, highlighting its features and technologies used.</p>
+                            <a href="#" class="btn hbtn">View Project</a>     
+                        </div>
+                    </div>
+                </div>
+            </div>
+      </section>
+      <section class="whatido mt-5   " id="whatido">
+        <div class="container wcon d-flex pt-5 " >
+           <div class="text-start mb-5 pt-5 wddiv  " style="width:30%">
+            <h2 class="mb-5">What I Do ?</h2>
+            <p class="fs-5 mb-5">I specialize in creating dynamic, responsive websites that provide an engaging user experience.</p>
+             <p class="fs-5 mb-5 hp"> <br> My expertise spans both frontend and backend development, allowing me to build complete web solutions from the ground up.<br> Whether it's designing intuitive interfaces or developing robust server-side logic, I am committed to delivering high-quality web applications that meet client needs and exceed expectations.</p>
+           </div>
+           
+           <div class=" d-flex justify-content-end align-items-end  flex-column wdcrd" style="width:70%">
+            
+                <div class="d-flex wic card ">
+                        <div class="card-body">
+                        <h5 class="card-title wit"> User Experience (UX) System Design</h5>
+
+                        <p class="card-text wicd">
+                          I design complete systems from concept to deployment, with a strong focus on delivering intuitive and user-friendly experiences
+                      </p>     
+                    </div>
+                  </div>
+                   <div class="card wic">
+                    <div class="card-body">
+                        <h5 class="card-title wit"> Database Architecture & Design</h5>
+                        <p class="card-text wicd">Building solid foundations for scalable applications
+I design and build relational database tables with precision, using Oracle and other tools to ensure data integrity, performance, and security.
+
+</p>     
+                    </div>
+                  </div>
+                   <div class="card wic">
+                    <div class="card-body">
+                      
+                        <h5 class="card-title wit">Frontend Development</h5>
+                        <p class="card-text wicd">Bringing interfaces to life with code and creativity
+I transform designs into responsive, interactive web experiences using HTML, CSS, JavaScript, and Bootstrap. From animated hero sections to tribute graphics, your frontend work is visually engaging and culturally rich—optimized for both desktop and mobile users.
+</p>
+                    </div>
+                  </div>
+                   <div class="card wic">
+                    <div class="card-body">
+                                         <h5 class="card-title wit">Backend Development</h5>
+                        <p class="card-text wicd">I build the engine behind the interface using JSP and server-side scripting. Your backend work handles form submissions, dynamic content loading, and secure data transactions—especially in modular dashboards and multi-section forms.
+</p>   
+  
+                    </div>
+                  </div>
+            </div>
+        </div>
+      </section>
+        
+</div>
+
+
+
+
+
+
+
      <up class="up " onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
         <i class="bi bi-arrow-up"></i>  
         </up>
